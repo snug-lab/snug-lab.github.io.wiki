@@ -23,11 +23,12 @@ Nosso wiki tem como finalidade responder às perguntas mais frequentes que as pe
 ### Como fazer CI (integração contínua) da minha aplicação?
 [https://documentation.codeship.com/languages/nodejs/](https://documentation.codeship.com/languages/nodejs/)
 
-### Como fazer o monitoramento de performance da minha aplicaçao?
+### Como fazer o monitoramento de performance da minha aplicação?
 [https://newrelic.com/nodejs](https://newrelic.com/nodejs)
 
 ### Onde nos encontrar?
 
+* Website - https://snug-lab.github.io/
 * Google Groups - https://groups.google.com/forum/#!forum/sorocaba-node-user-group
 * Github - https://github.com/snug-lab
 * Slack - http://snug-lab.herokuapp.com/
