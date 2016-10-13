@@ -1,0 +1,2 @@
+---
+SNUG - Sorocaba Node User Group
