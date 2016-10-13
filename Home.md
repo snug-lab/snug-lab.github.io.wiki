@@ -11,7 +11,7 @@ Noss wiki tem como finalidade responder às perguntas mais frequentes que as pes
 [https://devcenter.heroku.com/articles/deploying-nodejs](https://devcenter.heroku.com/articles/deploying-nodejs)
 
 ### Como utilizar um banco de dados MongoDB na Nuvem?
-[http://docs.mlab.com/(http://docs.mlab.com/)
+[http://docs.mlab.com/](http://docs.mlab.com/)
 
 ### Como fazer CI (integração contínua) da minha aplicação?
 [https://documentation.codeship.com/languages/nodejs/](https://documentation.codeship.com/languages/nodejs/)
