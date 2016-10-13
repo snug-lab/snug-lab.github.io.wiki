@@ -26,3 +26,9 @@ Nosso wiki tem como finalidade responder às perguntas mais frequentes que as pe
 ### Como fazer o monitoramento de performance da minha aplicaçao?
 [https://newrelic.com/nodejs](https://newrelic.com/nodejs)
 
+### Onde nos encontrar?
+
+* Google Groups - Sorocaba Node User Group
+* Github - https://github.com/snug-lab
+* Slack - http://snug-lab.herokuapp.com/
+* Meetup - http://www.meetup.com/pt-BR/Sorocaba-Node-User-Group-SNUG/
