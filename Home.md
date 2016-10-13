@@ -1,4 +1,4 @@
-# SNUG - Sorocaba Node User Group
+# SNUG - Sorocaba Node.js User Group
 Nosso wiki tem como finalidade responder às perguntas mais frequentes que as pessoas fazem com relação ao desenvolvimento com Node.js.
 
 ### O que é o Node.js?
