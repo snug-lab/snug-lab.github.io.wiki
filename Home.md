@@ -17,6 +17,9 @@ Nosso wiki tem como finalidade responder às perguntas mais frequentes que as pe
 ### Como utilizar um banco de dados MongoDB na Nuvem?
 [http://docs.mlab.com/](http://docs.mlab.com/)
 
+### Como utilizar uma ferramenta de Elasticsearch na nuvem?
+[https://docs.bonsai.io/docs/nodejs](https://docs.bonsai.io/docs/nodejs)
+
 ### Como fazer CI (integração contínua) da minha aplicação?
 [https://documentation.codeship.com/languages/nodejs/](https://documentation.codeship.com/languages/nodejs/)
 
