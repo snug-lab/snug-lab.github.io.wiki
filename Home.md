@@ -28,7 +28,7 @@ Nosso wiki tem como finalidade responder às perguntas mais frequentes que as pe
 
 ### Onde nos encontrar?
 
-* Google Groups - Sorocaba Node User Group
+* Google Groups - https://groups.google.com/forum/#!forum/sorocaba-node-user-group
 * Github - https://github.com/snug-lab
 * Slack - http://snug-lab.herokuapp.com/
 * Meetup - http://www.meetup.com/pt-BR/Sorocaba-Node-User-Group-SNUG/
