@@ -20,6 +20,9 @@ Nosso wiki tem como finalidade responder às perguntas mais frequentes que as pe
 ### Como utilizar uma ferramenta de Elasticsearch na nuvem?
 [https://docs.bonsai.io/docs/nodejs](https://docs.bonsai.io/docs/nodejs)
 
+### Como gerenciar o log da minha aplicação?
+[https://www.loggly.com/docs/nodejs-logs/](https://www.loggly.com/docs/nodejs-logs/)
+
 ### Como fazer CI (integração contínua) da minha aplicação?
 [https://documentation.codeship.com/languages/nodejs/](https://documentation.codeship.com/languages/nodejs/)
 
