@@ -1,5 +1,5 @@
 # SNUG - Sorocaba Node User Group
-Noss wiki tem como finalidade responder às perguntas mais frequentes que as pessoas fazem com relação ao desenvolvimento com Node.js.
+Nosso wiki tem como finalidade responder às perguntas mais frequentes que as pessoas fazem com relação ao desenvolvimento com Node.js.
 
 ### O que é o Node.js?
 [https://nodejs.org/en/about/](https://nodejs.org/en/about/)
