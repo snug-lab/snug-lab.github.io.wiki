@@ -7,7 +7,11 @@ Nosso wiki tem como finalidade responder às perguntas mais frequentes que as pe
 ### Como instalar o Node.js?
 [https://nodejs.org/en/download/](https://nodejs.org/en/download/)
 
-### Como fazer deploy de uma aplicação da Nuvem?
+### Quais são os frameworks web mais utilizados?
+* [https://expressjs.com/](https://expressjs.com/)
+* [http://hapijs.com/](http://hapijs.com/)
+
+### Como fazer deploy de uma aplicação Node.js na Nuvem?
 [https://devcenter.heroku.com/articles/deploying-nodejs](https://devcenter.heroku.com/articles/deploying-nodejs)
 
 ### Como utilizar um banco de dados MongoDB na Nuvem?
