@@ -4,7 +4,7 @@ Nosso wiki tem como finalidade responder às perguntas mais frequentes que as pe
 ### O que é o Node.js?
 [https://nodejs.org/en/about/](https://nodejs.org/en/about/)
 
-### Como instalar o Node.js na minha máquina?
+### Como instalar o Node.js?
 [https://nodejs.org/en/download/](https://nodejs.org/en/download/)
 
 ### Como fazer deploy de uma aplicação da Nuvem?
