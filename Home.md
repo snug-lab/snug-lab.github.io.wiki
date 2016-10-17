@@ -12,7 +12,7 @@ Nosso wiki tem como finalidade responder às perguntas mais frequentes que as pe
 * [http://hapijs.com/](http://hapijs.com/)
 
 ### Como fazer automação de tarefas (Saas, minify, uglify, bundle)?
-* [http://gulpjs.com/] (http://gulpjs.com/)
+[http://gulpjs.com/] (http://gulpjs.com/)
 
 ### Como fazer deploy de uma aplicação Node.js na Nuvem?
 [https://devcenter.heroku.com/articles/deploying-nodejs](https://devcenter.heroku.com/articles/deploying-nodejs)
