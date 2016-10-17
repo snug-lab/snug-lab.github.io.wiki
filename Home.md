@@ -11,6 +11,13 @@ Nosso wiki tem como finalidade responder às perguntas mais frequentes que as pe
 * [https://expressjs.com/](https://expressjs.com/)
 * [http://hapijs.com/](http://hapijs.com/)
 
+### Quais são as linguagens de marcação JS mais utilizadas?
+* [Jade/Pug - https://pugjs.org/api/getting-started.html](https://pugjs.org/api/getting-started.html)
+* [http://mustache.github.io/](http://mustache.github.io/)
+* [https://mozilla.github.io/nunjucks/](https://mozilla.github.io/nunjucks/)
+* [http://ejs.co/](http://ejs.co/)
+* [http://handlebarsjs.com/](http://handlebarsjs.com/)
+
 ### Como fazer automação de tarefas (Saas, minify, uglify, bundle)?
 [http://gulpjs.com/] (http://gulpjs.com/)
 
