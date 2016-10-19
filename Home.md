@@ -10,6 +10,7 @@ Nosso wiki tem como finalidade responder às perguntas mais frequentes que as pe
 ### Quais são os frameworks web mais utilizados?
 * [https://expressjs.com/](https://expressjs.com/)
 * [http://hapijs.com/](http://hapijs.com/)
+* [http://koajs.com/](http://koajs.com/)
 
 ### Quais são as linguagens de marcação JS mais utilizadas?
 * [Jade/Pug - https://pugjs.org/api/getting-started.html](https://pugjs.org/api/getting-started.html)
