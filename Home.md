@@ -19,6 +19,10 @@ Nosso wiki tem como finalidade responder às perguntas mais frequentes que as pe
 * [http://ejs.co/](http://ejs.co/)
 * [http://handlebarsjs.com/](http://handlebarsjs.com/)
 
+### Como fazer teste automatizado da sua aplicação?
+* [https://mochajs.org/](https://mochajs.org/)
+* [http://chaijs.com/](http://chaijs.com/)
+
 ### Como fazer automação de tarefas (Saas, minify, uglify, bundle)?
 [http://gulpjs.com/] (http://gulpjs.com/)
 
