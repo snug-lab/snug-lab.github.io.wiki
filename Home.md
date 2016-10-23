@@ -19,6 +19,20 @@ Nosso wiki tem como finalidade responder às perguntas mais frequentes que as pe
 * [http://ejs.co/](http://ejs.co/)
 * [http://handlebarsjs.com/](http://handlebarsjs.com/)
 
+### Quais as IDEs mais utilizadas?
+* [Intellij IDEA](https://www.jetbrains.com/idea/)
+* [Cloud 9](https://c9.io/)
+* [Komodo](http://komodoide.com/)
+* [WebStorm](https://www.jetbrains.com/webstorm/)
+* [Sublime Text](http://www.sublimetext.com/)
+* [Atom](https://atom.io/)
+* [Brackets](http://brackets.io/?lang=en)
+* [Eclipse](http://www.nodeclipse.org/)
+
+### Como debugar minha aplicação?
+* [https://nodejs.org/api/debugger.html](https://nodejs.org/api/debugger.html)
+* [https://atom.io/packages/node-debugger](https://atom.io/packages/node-debugger)
+
 ### Como fazer teste automatizado da sua aplicação?
 * [https://mochajs.org/](https://mochajs.org/)
 * [http://chaijs.com/](http://chaijs.com/)
