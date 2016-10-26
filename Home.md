@@ -57,6 +57,7 @@ Nosso wiki tem como finalidade responder às perguntas mais frequentes que as pe
 
 ### Como fazer o monitoramento de performance da minha aplicação?
 [https://newrelic.com/nodejs](https://newrelic.com/nodejs)
+[https://trace.risingstack.com/](https://trace.risingstack.com/)
 
 ### Onde nos encontrar?
 
