@@ -29,10 +29,12 @@ Nosso wiki tem como finalidade responder às perguntas mais frequentes que as pe
 * [Atom](https://atom.io/)
 * [Brackets](http://brackets.io/?lang=en)
 * [Eclipse](http://www.nodeclipse.org/)
+* [Visual Studio Code](http://code.visualstudio.com/)
 
 ### Como debugar minha aplicação?
 * [https://nodejs.org/api/debugger.html](https://nodejs.org/api/debugger.html)
 * [https://atom.io/packages/node-debugger](https://atom.io/packages/node-debugger)
+* [https://code.visualstudio.com/Docs/editor/debugging](https://code.visualstudio.com/Docs/editor/debugging)
 
 ### Como fazer teste automatizado da sua aplicação?
 * [https://mochajs.org/](https://mochajs.org/)
@@ -59,6 +61,7 @@ Nosso wiki tem como finalidade responder às perguntas mais frequentes que as pe
 ### Como fazer o monitoramento de performance da minha aplicação?
 [https://newrelic.com/nodejs](https://newrelic.com/nodejs)
 [https://trace.risingstack.com/](https://trace.risingstack.com/)
+[https://keymetrics.io/](https://keymetrics.io/)
 
 ### Onde nos encontrar?
 
