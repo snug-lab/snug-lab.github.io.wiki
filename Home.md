@@ -5,7 +5,8 @@ Nosso wiki tem como finalidade responder às perguntas mais frequentes que as pe
 [https://nodejs.org/en/about/](https://nodejs.org/en/about/)
 
 ### Como instalar o Node.js?
-[https://nodejs.org/en/download/](https://nodejs.org/en/download/)
+* [Node Version Manager - NVM (recomendado)](https://github.com/creationix/nvm#node-version-manager)
+* [https://nodejs.org/en/download/](https://nodejs.org/en/download/)
 
 ### Quais são os frameworks web mais utilizados?
 * [https://expressjs.com/](https://expressjs.com/)
